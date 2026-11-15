@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-
-User-agent: Googlebot-Image
-Allow: /images/
-
-Sitemap: https://floodedbasementsumppump.us/sitemap.xml
