@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 
-# All current HTML pages carry meta robots noindex until verified.
+User-agent: Googlebot-Image
+Allow: /images/
+
 Sitemap: https://floodedbasementsumppump.us/sitemap.xml
