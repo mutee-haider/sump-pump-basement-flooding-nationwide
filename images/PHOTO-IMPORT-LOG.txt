@@ -1,0 +1,10 @@
+Gallery image candidates: {'water-damage': 32, 'mold-remediation': 56, 'crawl-space-restoration': 19, 'thermal-imaging': 6, 'moisture-testing': 10, 'drying-equipment': 12, 'commercial-damage': 5, 'sewage-cleanup': 9}
+water-damage imported 18 of 18
+drying-equipment imported 7 of 7
+moisture-testing imported 10 of 10
+thermal-imaging imported 5 of 6
+crawl-space-restoration imported 9 of 9
+mold-remediation imported 9 of 9
+commercial-damage imported 1 of 5
+sewage-cleanup imported 5 of 6
+SUCCESS: 64 real photos downloaded into images/restoration/; 80 pages integrated.
