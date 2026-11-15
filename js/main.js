@@ -1,0 +1,3 @@
+"use strict";const b=document.querySelector(".menu-button"),n=document.getElementById("nav");if(b&&n){b.addEventListener("click",()=>{const open=b.getAttribute("aria-expanded")!=="true";b.setAttribute("aria-expanded",String(open));n.classList.toggle("open",open)});n.addEventListener("click",e=>{if(e.target.closest("a")){n.classList.remove("open");b.setAttribute("aria-expanded","false")}})}document.querySelectorAll("[data-year]").forEach(el=>el.textContent=String(new Date().getFullYear()));
+/* Favicon for all static pages without duplicating HTML */
+if(!document.querySelector('link[rel="icon"]')){const icon=document.createElement("link");icon.rel="icon";icon.type="image/webp";icon.href="/images/logo/mh-basement-flood-cleanup-logo-64.webp";document.head.appendChild(icon)}
